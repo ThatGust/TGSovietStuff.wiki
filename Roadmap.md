@@ -6,13 +6,13 @@
 > - RD-54 type (RD-54, RD-57, RD-57M, RD-57A-1)
 
 
-## 0.2.0 – [Zarya Revamp]
+## 0.1.1 – [Zarya Revamp]
 
 > **Planned**
 > - Re-do Textures
 > - Ensure compatibility (i have to proper look into this)
 
-## 0.3.0 – [Engines pt.1]
+## 0.2.0 – [Engines pt.1]
 
 > **Planned**
 > - RD-56 type (RD-56, RD-56M, RD-56M LNG)
@@ -32,14 +32,14 @@
 > - RD-270 (RD-270M)
 > - RD-301
 
-## 0.3.0 – [LKT Lander]
+## 1.0.0 – [LKT Lander]
 
-## 0.3.0 – [LKM Lander]
+## 1.3.0 – [Mars-5M]
 
-## 0.3.0 – [Mars-5M]
+## 1.1.0 – [LKM Lander]
 
-## 0.3.0 – [Mars Aelita Project Lander (1969)]
+## 1.4.0 – [Mars Aelita Project Lander (1969)]
 
-## 0.3.0 – [Solar Gas Generators - Mir-2]
+## 1.5.0 – [Solar Gas Generators - Mir-2]
 
-## 0.3.0 – [Zevs Probe]
+## 1.6.0 – [Zevs Probe]
