@@ -1,4 +1,4 @@
-## 0.1.0 – [First release milestone] (*In Progress*)
+## 0.1.0 – [First release] (*In Progress*)
 
 > **Changelog**
 > - [Feature or change]
