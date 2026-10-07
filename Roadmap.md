@@ -32,6 +32,8 @@
 > - RD-270 (RD-270M)
 > - RD-301
 
+## 1.0.0 – [MKBS Station Modules]
+
 ## 1.0.0 – [LKT Lander]
 
 ## 1.3.0 – [Mars-5M]
